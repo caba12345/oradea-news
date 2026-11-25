@@ -5,11 +5,18 @@
 // Itemi noi se ADAUGĂ LA ÎNCEPUTUL listei. Dedup după url și subiect.
 window.RADAR_ITEMS = [
   {
-    "date": "2026-11-23", "sev": "rosu", "cat": "sun",
-    "title": "ULTIMELE 4 ZILE: înscrierea la cursul SUN Sesiunea 2 se închide vineri, 27 noiembrie, ora 20:00",
-    "summary": "Fără alte prelungiri anunțate; 4 zile rămase, exclusiv pe minimis.imm.gov.ro.",
-    "why": "Dacă nu te-ai înscris la curs, fă-o chiar acum — nu mai amâna.",
+    "date": "2026-11-25", "sev": "rosu", "cat": "sun",
+    "title": "UPDATE: DOAR 2 ZILE — înscrierea la cursul SUN Sesiunea 2 se închide vineri, 27 noiembrie, ora 20:00",
+    "summary": "Nicio prelungire nouă; 2 zile rămase, exclusiv pe minimis.imm.gov.ro.",
+    "why": "Ultima șansă — dacă nu te-ai înscris la curs, fă-o azi.",
     "url": "https://economie.gov.ro/termenul-de-inscriere-in-programul-start-up-nation-a-fost-prelungit/", "source": "economie.gov.ro · MEDAT", "pub": "2026-11-05"
+  },
+  {
+    "date": "2026-11-25", "sev": "verde", "cat": "oradea",
+    "title": "FIORA5 (Oradea, procesoare RISC-V pentru edge/AI) strânge finanțare printr-o campanie pe Growceanu",
+    "summary": "Companie tech din Oradea; rundă seed 500.000-1.000.000 EUR, deja 150.000 EUR de la Vest Ventures.",
+    "why": "Context ecosistem local — nu e sursă de finanțare pentru Paul.",
+    "url": "https://financiarul.ro/investitii/fiora5-a-primit-150-000-de-euro-pentru-designuri-de-procesoare-intr/", "source": "financiarul.ro", "pub": "2026-11-24"
   },
   {
     "date": "2026-11-06", "sev": "rosu", "cat": "sun",
