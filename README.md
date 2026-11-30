@@ -1,7 +1,7 @@
 # 📡 Radar Finanțări Oradea
 
-🚨🚨 **ULTIMA ZI — înscrierea la cursul SUN Sesiunea 2 se închide ASTĂZI, 27 noiembrie 2026, ora 20:00**
-MEDAT a prelungit cu 3 săptămâni fereastra de înscriere la curs, de la estimarea inițială (~5 noiembrie) până pe **27 noiembrie 2026, ora 20:00**, exclusiv pe minimis.imm.gov.ro. Nicio prelungire suplimentară găsită — dacă nu te-ai înscris încă, **fă-o ACUM, în următoarele ore**. Pași imediați: (1) intră pe minimis.imm.gov.ro și înscrie-te la curs (18-29 ani); (2) alege un furnizor din [lista celor 113 acreditați MEDAT](https://economie.gov.ro/start-up-nation-medat-publica-lista-furnizorilor-de-formare-profesionala/); (3) pregătește din timp ideea de afacere (IoT + platformă de date, CAEN 2651) pentru planul de afaceri de după curs. Detalii: [news/2026-11-27.md](news/2026-11-27.md), [news/2026-11-06.md](news/2026-11-06.md), [news/2026-10-02.md](news/2026-10-02.md), [news/2026-10-05.md](news/2026-10-05.md).
+🟡 **Înscrierea la cursul SUN Sesiunea 2 s-a încheiat — 27 noiembrie 2026, ora 20:00**
+Fereastra de înscriere la curs (prelungită cu 3 săptămâni, până pe **27 noiembrie 2026, ora 20:00**) s-a închis fără altă prelungire găsită. Nu există încă un bilanț oficial public de câți s-au înscris și nicio dată anunțată pentru faza următoare — **depunerea cererii de finanțare de 250.000 lei**, posibilă după absolvirea cursului. Dacă te-ai înscris la curs: urmărește absolvirea și pregătește planul de afaceri (IoT + platformă de date, CAEN 2651) pentru depunere. Dacă nu te-ai înscris: locul din Sesiunea 2 e pierdut — rămâne de urmărit anunțarea unei eventuale Sesiuni 3 sau a ediției următoare. Detalii: [news/2026-11-30.md](news/2026-11-30.md), [news/2026-11-27.md](news/2026-11-27.md), [news/2026-11-06.md](news/2026-11-06.md), [news/2026-10-02.md](news/2026-10-02.md), [news/2026-10-05.md](news/2026-10-05.md).
 
 Digest automat de știri despre finanțări nerambursabile și business pentru un startup în Oradea / regiunea Nord-Vest — rulează **luni, miercuri și vineri dimineața** (agent automat). Fiecare rulare adaugă un fișier în `news/` și actualizează **dashboard-ul** (`docs/index.html` + `docs/data.js`) și acest index.
 
@@ -16,10 +16,11 @@ Digest automat de știri despre finanțări nerambursabile și business pentru u
 
 ## 🚨 Alerte active
 
-- **Start-Up Nation Sesiunea 2 (Pilonul I)**: ÎNSCRIERI DESCHISE din **6 octombrie 2026, ora 10:00**, pe minimis.imm.gov.ro, acum PRELUNGITE până pe **27 noiembrie 2026, ora 20:00** (anunț MEDAT, 5 noiembrie — interes scăzut, peste 11.400 din 17.600 locuri încă libere la 4 noiembrie, ora 12:00). Exclusiv 18-29 ani (fără Pilonul II). Finanțarea de 250.000 lei se cere după absolvirea cursului, fără garanție automată. **Lista celor 113 furnizori de curs e deja publicată** (vezi link mai sus) — alege-l din timp. **ASTĂZI (27 nov) e ultima zi — dacă nu te-ai înscris, fă-o ACUM.**
+- **Start-Up Nation Sesiunea 2 (Pilonul I)**: ÎNSCRIEREA LA CURS S-A ÎNCHIS pe **27 noiembrie 2026, ora 20:00** (deschisă din 6 octombrie, prelungită o dată). Exclusiv 18-29 ani (fără Pilonul II). Niciun bilanț oficial public de înscriși găsit încă. Finanțarea de 250.000 lei se cere **după absolvirea cursului**, fără dată anunțată pentru deschiderea depunerii cererii — de urmărit la fiecare rulare. Conform Ordinului 280/2026, platforma pentru firme rămâne deschisă până la max. 7 zile lucrătoare de la finalul ultimului curs, deci depunerea ar putea deveni posibilă în curând pentru primii absolvenți.
 
 ## 📰 Digesturi (cele mai noi sus)
 
+- [2026-11-30](news/2026-11-30.md) — 🟡 înscrierea la curs s-a închis, fără bilanț sau dată pentru depunerea cererii
 - [2026-11-27](news/2026-11-27.md) — 🔴 ultima zi de înscriere la cursul SUN, fără alte noutăți
 - [2026-11-25](news/2026-11-25.md) — 🔴 doar 2 zile rămase la înscrierea SUN, FIORA5 Oradea strânge fonduri
 - [2026-11-23](news/2026-11-23.md) — 🔴 doar 4 zile rămase la înscrierea SUN, fără alte noutăți

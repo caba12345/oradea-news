@@ -5,6 +5,13 @@
 // Itemi noi se ADAUGĂ LA ÎNCEPUTUL listei. Dedup după url și subiect.
 window.RADAR_ITEMS = [
   {
+    "date": "2026-11-30", "sev": "galben", "cat": "sun",
+    "title": "Înscrierea la cursul SUN Sesiunea 2 s-a încheiat pe 27 noiembrie, fără bilanț oficial sau dată pentru depunerea cererii de finanțare",
+    "summary": "Curs închis 27 nov, 20:00; nicio dată anunțată pentru faza de depunere a cererii de 250.000 lei.",
+    "why": "Următorul pas relevant pentru Paul — de urmărit imediat ce apare data.",
+    "url": "https://economie.gov.ro/termenul-de-inscriere-in-programul-start-up-nation-a-fost-prelungit/", "source": "radar · fără sursă nouă", "pub": "2026-11-30"
+  },
+  {
     "date": "2026-11-27", "sev": "rosu", "cat": "sun",
     "title": "UPDATE: ULTIMA ZI — înscrierea la cursul SUN Sesiunea 2 se închide azi, 27 noiembrie, ora 20:00",
     "summary": "Nicio prelungire nouă găsită; termenul rămâne azi, ora 20:00, pe minimis.imm.gov.ro.",
