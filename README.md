@@ -20,6 +20,7 @@ Digest automat de știri despre finanțări nerambursabile și business pentru u
 
 ## 📰 Digesturi (cele mai noi sus)
 
+- [2026-12-02](news/2026-12-02.md) — 🟡 fără noutăți, tot fără bilanț SUN sau dată depunere cerere
 - [2026-11-30](news/2026-11-30.md) — 🟡 înscrierea la curs s-a închis, fără bilanț sau dată pentru depunerea cererii
 - [2026-11-27](news/2026-11-27.md) — 🔴 ultima zi de înscriere la cursul SUN, fără alte noutăți
 - [2026-11-25](news/2026-11-25.md) — 🔴 doar 2 zile rămase la înscrierea SUN, FIORA5 Oradea strânge fonduri
