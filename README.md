@@ -1,7 +1,7 @@
 # 📡 Radar Finanțări Oradea
 
-🟡 **Înscrierea la cursul SUN Sesiunea 2 s-a încheiat — 27 noiembrie 2026, ora 20:00**
-Fereastra de înscriere la curs (prelungită cu 3 săptămâni, până pe **27 noiembrie 2026, ora 20:00**) s-a închis fără altă prelungire găsită. Nu există încă un bilanț oficial public de câți s-au înscris și nicio dată anunțată pentru faza următoare — **depunerea cererii de finanțare de 250.000 lei**, posibilă după absolvirea cursului. Dacă te-ai înscris la curs: urmărește absolvirea și pregătește planul de afaceri (IoT + platformă de date, CAEN 2651) pentru depunere. Dacă nu te-ai înscris: locul din Sesiunea 2 e pierdut — rămâne de urmărit anunțarea unei eventuale Sesiuni 3 sau a ediției următoare. Detalii: [news/2026-11-30.md](news/2026-11-30.md), [news/2026-11-27.md](news/2026-11-27.md), [news/2026-11-06.md](news/2026-11-06.md), [news/2026-10-02.md](news/2026-10-02.md), [news/2026-10-05.md](news/2026-10-05.md).
+🔴 **UPDATE — Înscrierea la cursul SUN NU s-a închis: prelungită până pe 30 decembrie 2026, ora 20:00**
+Spre deosebire de ce arăta radarul anterior, MEDAT a prelungit din nou înscrierea la cursul SUN Sesiunea 2, de data asta până pe **30 decembrie 2026, ora 20:00**, dar DOAR pentru categoriile cu locuri rămase. La 27 noiembrie erau încă **6.150 locuri libere** la categoria generală „tineri din regiuni mai puțin dezvoltate" (non-romi) — categoria lui Paul (Nord-Vest/Bihor e regiune mai puțin dezvoltată). **Înscrie-te ACUM pe minimis.imm.gov.ro dacă nu ai făcut-o încă** — numărul de locuri scade continuu și nu e garantat până la termen. După absolvirea cursului urmează depunerea cererii de finanțare de 250.000 lei (tot fără dată anunțată pentru faza asta). Detalii: [news/2026-12-04.md](news/2026-12-04.md), [news/2026-11-30.md](news/2026-11-30.md), [news/2026-11-27.md](news/2026-11-27.md), [news/2026-11-06.md](news/2026-11-06.md), [news/2026-10-02.md](news/2026-10-02.md), [news/2026-10-05.md](news/2026-10-05.md).
 
 Digest automat de știri despre finanțări nerambursabile și business pentru un startup în Oradea / regiunea Nord-Vest — rulează **luni, miercuri și vineri dimineața** (agent automat). Fiecare rulare adaugă un fișier în `news/` și actualizează **dashboard-ul** (`docs/index.html` + `docs/data.js`) și acest index.
 
@@ -16,10 +16,11 @@ Digest automat de știri despre finanțări nerambursabile și business pentru u
 
 ## 🚨 Alerte active
 
-- **Start-Up Nation Sesiunea 2 (Pilonul I)**: ÎNSCRIEREA LA CURS S-A ÎNCHIS pe **27 noiembrie 2026, ora 20:00** (deschisă din 6 octombrie, prelungită o dată). Exclusiv 18-29 ani (fără Pilonul II). Niciun bilanț oficial public de înscriși găsit încă. Finanțarea de 250.000 lei se cere **după absolvirea cursului**, fără dată anunțată pentru deschiderea depunerii cererii — de urmărit la fiecare rulare. Conform Ordinului 280/2026, platforma pentru firme rămâne deschisă până la max. 7 zile lucrătoare de la finalul ultimului curs, deci depunerea ar putea deveni posibilă în curând pentru primii absolvenți.
+- **Start-Up Nation Sesiunea 2 (Pilonul I)**: ÎNSCRIEREA LA CURS E ÎNCĂ DESCHISĂ — prelungită a doua oară, până pe **30 decembrie 2026, ora 20:00**, dar doar pentru categoriile cu locuri rămase (6.150 la „tineri regiuni mai puțin dezvoltate" non-romi, la 27 nov). Exclusiv 18-29 ani (fără Pilonul II). Finanțarea de 250.000 lei se cere **după absolvirea cursului**, fără dată anunțată pentru deschiderea depunerii cererii — de urmărit la fiecare rulare. Conform Ordinului 280/2026, platforma pentru firme rămâne deschisă până la max. 7 zile lucrătoare de la finalul ultimului curs, deci depunerea ar putea deveni posibilă în curând pentru primii absolvenți.
 
 ## 📰 Digesturi (cele mai noi sus)
 
+- [2026-12-04](news/2026-12-04.md) — 🔴 UPDATE: înscrierea la curs NU s-a închis, prelungită până pe 30 decembrie
 - [2026-12-02](news/2026-12-02.md) — 🟡 fără noutăți, tot fără bilanț SUN sau dată depunere cerere
 - [2026-11-30](news/2026-11-30.md) — 🟡 înscrierea la curs s-a închis, fără bilanț sau dată pentru depunerea cererii
 - [2026-11-27](news/2026-11-27.md) — 🔴 ultima zi de înscriere la cursul SUN, fără alte noutăți
