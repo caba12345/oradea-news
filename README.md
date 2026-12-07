@@ -20,6 +20,7 @@ Digest automat de știri despre finanțări nerambursabile și business pentru u
 
 ## 📰 Digesturi (cele mai noi sus)
 
+- [2026-12-07](news/2026-12-07.md) — 🟡 fără noutăți, curs SUN tot deschis până pe 30 dec
 - [2026-12-04](news/2026-12-04.md) — 🔴 UPDATE: înscrierea la curs NU s-a închis, prelungită până pe 30 decembrie
 - [2026-12-02](news/2026-12-02.md) — 🟡 fără noutăți, tot fără bilanț SUN sau dată depunere cerere
 - [2026-11-30](news/2026-11-30.md) — 🟡 înscrierea la curs s-a închis, fără bilanț sau dată pentru depunerea cererii
