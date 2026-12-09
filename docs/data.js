@@ -5,6 +5,13 @@
 // Itemi noi se ADAUGĂ LA ÎNCEPUTUL listei. Dedup după url și subiect.
 window.RADAR_ITEMS = [
   {
+    "date": "2026-12-09", "sev": "galben", "cat": "finantari",
+    "title": "Nucleo Ventures lansează azi (9 dec) campania „Let's Fund It\" pentru granturile catalitice, cu MARC Impact/BCR Social Finance",
+    "summary": "Lansare 9 dec la Cluj; promovează fondul de granturi de validare de 1,7 mil. EUR; fără criterii/aplicație publicate încă.",
+    "why": "Posibil prim pas spre un apel public la grantul pre-seed Nucleo — verifică în zilele următoare.",
+    "url": "https://www.revistabiz.ro/nucleo-ventures-a-angajat-finantari-de-aproape-4-milioane-de-euro-pentru-14-start-up-uri/", "source": "Revista Biz · Nucleo Ventures / MARC Impact Program", "pub": "2026-12-02"
+  },
+  {
     "date": "2026-12-04", "sev": "rosu", "cat": "sun",
     "title": "UPDATE: Înscrierea la cursul SUN Sesiunea 2 NU s-a închis — prelungită până pe 30 decembrie 2026, ora 20:00, cu locuri la categoria ta",
     "summary": "Termen nou 30 dec 20:00; 6.150 locuri libere (27 nov) la tineri din regiuni mai puțin dezvoltate, non-romi.",
