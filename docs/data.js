@@ -5,6 +5,13 @@
 // Itemi noi se ADAUGĂ LA ÎNCEPUTUL listei. Dedup după url și subiect.
 window.RADAR_ITEMS = [
   {
+    "date": "2026-12-11", "sev": "verde", "cat": "finantari",
+    "title": "PR Nord-Vest prelungește apelul 132.A.2 (investiții IMM în parcuri de specializare inteligentă) până pe 31 mai 2027",
+    "summary": "Instrucțiunea 86/27.11.2026; termen nou 31 mai 2027 (fost 31 dec 2026); buget 49,5 mil. EUR regional.",
+    "why": "Necesită locație în parc + CAEN RIS3; prag/eligibilitate neclare pentru un newco solo.",
+    "url": "https://oportunitati-ue.gov.ro/pr-nord-vest-publica-instructiunea-86-27-11-2026-privind-prelungirea-perioadei-de-depunere-a-cererilor-de-finantare-pentru-apelul-de-proiecte-prnv-2024-132-a-2-1-sprijinirea-dezvoltarii-unor/", "source": "oportunitati-ue.gov.ro · PR Nord-Vest", "pub": "2026-11-27"
+  },
+  {
     "date": "2026-12-09", "sev": "galben", "cat": "finantari",
     "title": "Nucleo Ventures lansează azi (9 dec) campania „Let's Fund It\" pentru granturile catalitice, cu MARC Impact/BCR Social Finance",
     "summary": "Lansare 9 dec la Cluj; promovează fondul de granturi de validare de 1,7 mil. EUR; fără criterii/aplicație publicate încă.",
