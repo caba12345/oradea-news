@@ -20,6 +20,7 @@ Digest automat de știri despre finanțări nerambursabile și business pentru u
 
 ## 📰 Digesturi (cele mai noi sus)
 
+- [2026-12-14](news/2026-12-14.md) — 🟡 Nucleo Ventures precizează cifrele granturilor (20x50-150k EUR), SUN fără noutăți
 - [2026-12-11](news/2026-12-11.md) — 🟢 apel PR Nord-Vest 132.A.2 prelungit la 31 mai 2027, SUN fără noutăți
 - [2026-12-09](news/2026-12-09.md) — 🟡 Nucleo Ventures lansează campania „Let's Fund It" pt. granturi catalitice
 - [2026-12-07](news/2026-12-07.md) — 🟡 fără noutăți, curs SUN tot deschis până pe 30 dec

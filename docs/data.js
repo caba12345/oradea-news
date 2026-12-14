@@ -12,11 +12,11 @@ window.RADAR_ITEMS = [
     "url": "https://oportunitati-ue.gov.ro/pr-nord-vest-publica-instructiunea-86-27-11-2026-privind-prelungirea-perioadei-de-depunere-a-cererilor-de-finantare-pentru-apelul-de-proiecte-prnv-2024-132-a-2-1-sprijinirea-dezvoltarii-unor/", "source": "oportunitati-ue.gov.ro · PR Nord-Vest", "pub": "2026-11-27"
   },
   {
-    "date": "2026-12-09", "sev": "galben", "cat": "finantari",
-    "title": "Nucleo Ventures lansează azi (9 dec) campania „Let's Fund It\" pentru granturile catalitice, cu MARC Impact/BCR Social Finance",
-    "summary": "Lansare 9 dec la Cluj; promovează fondul de granturi de validare de 1,7 mil. EUR; fără criterii/aplicație publicate încă.",
-    "why": "Posibil prim pas spre un apel public la grantul pre-seed Nucleo — verifică în zilele următoare.",
-    "url": "https://www.revistabiz.ro/nucleo-ventures-a-angajat-finantari-de-aproape-4-milioane-de-euro-pentru-14-start-up-uri/", "source": "Revista Biz · Nucleo Ventures / MARC Impact Program", "pub": "2026-12-02"
+    "date": "2026-12-14", "sev": "galben", "cat": "finantari",
+    "title": "UPDATE: Nucleo Ventures precizează cifrele granturilor catalitice — ~20 granturi a 50.000-150.000 EUR, cuplate obligatoriu cu investiție",
+    "summary": "1,76 mil. EUR din fonduri publice, ~20 granturi de 50.000-150.000 EUR; mereu alături de investiție de capital, nu grant simplu.",
+    "why": "Confirmă: neaccesibil fără accelerator/parcurs de investiție — nu un apel deschis direct.",
+    "url": "https://startupcafe.ro/intre-50000-150000-euro-startup-uri-tech-nucleo-ventures-1-76-milioane-euro-granturi-catalitice-111552", "source": "StartupCafe · economica.net · Nucleo Ventures", "pub": "2026-12-10"
   },
   {
     "date": "2026-12-04", "sev": "rosu", "cat": "sun",
