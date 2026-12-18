@@ -20,6 +20,7 @@ Digest automat de știri despre finanțări nerambursabile și business pentru u
 
 ## 📰 Digesturi (cele mai noi sus)
 
+- [2026-12-18](news/2026-12-18.md) — 🟡 fără noutăți, SUN neschimbat, curs tot până pe 30 dec
 - [2026-12-16](news/2026-12-16.md) — 🟡 fără noutăți, SUN neschimbat, curs tot până pe 30 dec
 - [2026-12-14](news/2026-12-14.md) — 🟡 Nucleo Ventures precizează cifrele granturilor (20x50-150k EUR), SUN fără noutăți
 - [2026-12-11](news/2026-12-11.md) — 🟢 apel PR Nord-Vest 132.A.2 prelungit la 31 mai 2027, SUN fără noutăți
