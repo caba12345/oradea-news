@@ -20,6 +20,7 @@ Digest automat de știri despre finanțări nerambursabile și business pentru u
 
 ## 📰 Digesturi (cele mai noi sus)
 
+- [2026-12-25](news/2026-12-25.md) — 🟡 fără noutăți, SUN neschimbat, curs tot până pe 30 dec
 - [2026-12-23](news/2026-12-23.md) — 🟡 fără noutăți, SUN neschimbat, curs tot până pe 30 dec
 - [2026-12-21](news/2026-12-21.md) — 🟡 fără noutăți, SUN neschimbat, curs tot până pe 30 dec
 - [2026-12-18](news/2026-12-18.md) — 🟡 fără noutăți, SUN neschimbat, curs tot până pe 30 dec
