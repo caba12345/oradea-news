@@ -1,7 +1,7 @@
 # 📡 Radar Finanțări Oradea
 
-🔴 **UPDATE — Înscrierea la cursul SUN NU s-a închis: prelungită până pe 30 decembrie 2026, ora 20:00**
-Spre deosebire de ce arăta radarul anterior, MEDAT a prelungit din nou înscrierea la cursul SUN Sesiunea 2, de data asta până pe **30 decembrie 2026, ora 20:00**, dar DOAR pentru categoriile cu locuri rămase. La 27 noiembrie erau încă **6.150 locuri libere** la categoria generală „tineri din regiuni mai puțin dezvoltate" (non-romi) — categoria lui Paul (Nord-Vest/Bihor e regiune mai puțin dezvoltată). **Înscrie-te ACUM pe minimis.imm.gov.ro dacă nu ai făcut-o încă** — numărul de locuri scade continuu și nu e garantat până la termen. După absolvirea cursului urmează depunerea cererii de finanțare de 250.000 lei (tot fără dată anunțată pentru faza asta). Detalii: [news/2026-12-04.md](news/2026-12-04.md), [news/2026-11-30.md](news/2026-11-30.md), [news/2026-11-27.md](news/2026-11-27.md), [news/2026-11-06.md](news/2026-11-06.md), [news/2026-10-02.md](news/2026-10-02.md), [news/2026-10-05.md](news/2026-10-05.md).
+🔴 **DOAR ~2 ZILE RĂMASE la înscrierea cursului SUN — termen 30 decembrie 2026, ora 20:00**
+MEDAT a prelungit din nou înscrierea la cursul SUN Sesiunea 2 până pe **30 decembrie 2026, ora 20:00**, dar DOAR pentru categoriile cu locuri rămase (tineri 18-29 din regiuni mai puțin dezvoltate + romi — categoria lui Paul e inclusă, Nord-Vest/Bihor e regiune mai puțin dezvoltată; categoriile 30+ ani și București-Ilfov sunt epuizate). **Înscrie-te ACUM pe minimis.imm.gov.ro dacă nu ai făcut-o încă** — mai sunt doar 2 zile, iar cererea semnată trebuie și încărcată, nu doar formularul completat. După absolvirea cursului urmează depunerea cererii de finanțare de 250.000 lei (tot fără dată anunțată pentru faza asta — dar bugetul de stat pe 2027 confirmă ~1,26 mld. lei alocați pentru plățile acestei ediții). Detalii: [news/2026-12-28.md](news/2026-12-28.md), [news/2026-12-04.md](news/2026-12-04.md), [news/2026-11-30.md](news/2026-11-30.md), [news/2026-11-27.md](news/2026-11-27.md), [news/2026-11-06.md](news/2026-11-06.md), [news/2026-10-02.md](news/2026-10-02.md), [news/2026-10-05.md](news/2026-10-05.md).
 
 Digest automat de știri despre finanțări nerambursabile și business pentru un startup în Oradea / regiunea Nord-Vest — rulează **luni, miercuri și vineri dimineața** (agent automat). Fiecare rulare adaugă un fișier în `news/` și actualizează **dashboard-ul** (`docs/index.html` + `docs/data.js`) și acest index.
 
@@ -16,10 +16,11 @@ Digest automat de știri despre finanțări nerambursabile și business pentru u
 
 ## 🚨 Alerte active
 
-- **Start-Up Nation Sesiunea 2 (Pilonul I)**: ÎNSCRIEREA LA CURS E ÎNCĂ DESCHISĂ — prelungită a doua oară, până pe **30 decembrie 2026, ora 20:00**, dar doar pentru categoriile cu locuri rămase (6.150 la „tineri regiuni mai puțin dezvoltate" non-romi, la 27 nov). Exclusiv 18-29 ani (fără Pilonul II). Finanțarea de 250.000 lei se cere **după absolvirea cursului**, fără dată anunțată pentru deschiderea depunerii cererii — de urmărit la fiecare rulare. Conform Ordinului 280/2026, platforma pentru firme rămâne deschisă până la max. 7 zile lucrătoare de la finalul ultimului curs, deci depunerea ar putea deveni posibilă în curând pentru primii absolvenți.
+- **Start-Up Nation Sesiunea 2 (Pilonul I)**: ÎNSCRIEREA LA CURS SE ÎNCHIDE ÎN ~2 ZILE — **30 decembrie 2026, ora 20:00**, doar pentru categoriile cu locuri rămase (tineri 18-29 ani din regiuni mai puțin dezvoltate + romi; categoriile 30+ ani și București-Ilfov epuizate). Exclusiv 18-29 ani (fără Pilonul II). Finanțarea de 250.000 lei se cere **după absolvirea cursului**, fără dată anunțată pentru deschiderea depunerii cererii — de urmărit la fiecare rulare. Bugetul de stat pe 2027 (înregistrat în Parlament 21 dec.) confirmă ~1,26 mld. lei alocați pentru plățile acestei ediții, dar nu anunță o ediție nouă. Conform Ordinului 280/2026, platforma pentru firme rămâne deschisă până la max. 7 zile lucrătoare de la finalul ultimului curs, deci depunerea ar putea deveni posibilă în curând pentru primii absolvenți.
 
 ## 📰 Digesturi (cele mai noi sus)
 
+- [2026-12-28](news/2026-12-28.md) — 🔴 doar ~2 zile la înscrierea cursului SUN, buget 2027 confirmă plăți
 - [2026-12-25](news/2026-12-25.md) — 🟡 fără noutăți, SUN neschimbat, curs tot până pe 30 dec
 - [2026-12-23](news/2026-12-23.md) — 🟡 fără noutăți, SUN neschimbat, curs tot până pe 30 dec
 - [2026-12-21](news/2026-12-21.md) — 🟡 fără noutăți, SUN neschimbat, curs tot până pe 30 dec

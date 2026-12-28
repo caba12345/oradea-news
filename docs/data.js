@@ -5,6 +5,20 @@
 // Itemi noi se ADAUGĂ LA ÎNCEPUTUL listei. Dedup după url și subiect.
 window.RADAR_ITEMS = [
   {
+    "date": "2026-12-28", "sev": "rosu", "cat": "sun",
+    "title": "Doar ~2 zile rămase la înscrierea cursului SUN Sesiunea 2 — termen 30 decembrie, ora 20:00",
+    "summary": "Termen 30 dec 2026, ora 20:00, doar categoriile cu locuri rămase; curs obligatoriu înainte de cerere.",
+    "why": "Ultima fereastră sigură — înscrie-te ACUM pe minimis.imm.gov.ro dacă n-ai făcut-o.",
+    "url": "https://financiarul.ro/fonduri-europene/inscrierile-la-cursurile-start-up-nation-au-fost-prelungite-pana-pe-30-decembrie-doar-in-categoriile-cu-locuri/", "source": "financiarul.ro · MEDAT", "pub": "2026-12-01"
+  },
+  {
+    "date": "2026-12-28", "sev": "galben", "cat": "sun",
+    "title": "Proiectul de buget 2027 alocă ~1,26 mld. lei pentru Start-Up Nation — doar plăți ediția 2024, nu ediție nouă",
+    "summary": "Buget 2027 înregistrat în Parlament 21 dec: ~1,26 mld. lei credite SUN; confirmă plăți ed. 4, fără semnal de ediție nouă.",
+    "why": "Confirmă bani disponibili pentru plata grantului tău după Sesiunea 2.",
+    "url": "https://startupcafe.ro/startup-nation-in-2027-programul-continua-cu-un-buget-de-1259-miliarde-lei-112317", "source": "StartupCafe · financiarul.ro", "pub": "2026-12-21"
+  },
+  {
     "date": "2026-12-11", "sev": "verde", "cat": "finantari",
     "title": "PR Nord-Vest prelungește apelul 132.A.2 (investiții IMM în parcuri de specializare inteligentă) până pe 31 mai 2027",
     "summary": "Instrucțiunea 86/27.11.2026; termen nou 31 mai 2027 (fost 31 dec 2026); buget 49,5 mil. EUR regional.",
