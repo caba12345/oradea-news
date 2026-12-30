@@ -5,11 +5,11 @@
 // Itemi noi se ADAUGĂ LA ÎNCEPUTUL listei. Dedup după url și subiect.
 window.RADAR_ITEMS = [
   {
-    "date": "2026-12-28", "sev": "rosu", "cat": "sun",
-    "title": "Doar ~2 zile rămase la înscrierea cursului SUN Sesiunea 2 — termen 30 decembrie, ora 20:00",
-    "summary": "Termen 30 dec 2026, ora 20:00, doar categoriile cu locuri rămase; curs obligatoriu înainte de cerere.",
-    "why": "Ultima fereastră sigură — înscrie-te ACUM pe minimis.imm.gov.ro dacă n-ai făcut-o.",
-    "url": "https://financiarul.ro/fonduri-europene/inscrierile-la-cursurile-start-up-nation-au-fost-prelungite-pana-pe-30-decembrie-doar-in-categoriile-cu-locuri/", "source": "financiarul.ro · MEDAT", "pub": "2026-12-01"
+    "date": "2026-12-30", "sev": "rosu", "cat": "sun",
+    "title": "UPDATE: ULTIMA ZI — înscrierea la cursul SUN Sesiunea 2 se închide AZI, 30 decembrie, ora 20:00",
+    "summary": "Azi e termenul final 30 dec 2026, 20:00, doar categoriile cu locuri rămase; cererea semnată trebuie încărcată.",
+    "why": "Dacă nu te-ai înscris la curs, trebuie făcut AZI — nu mai există altă fereastră.",
+    "url": "https://financiarul.ro/fonduri-europene/inscrierile-la-cursurile-start-up-nation-au-fost-prelungite-pana-pe-30-decembrie-doar-in-categoriile-cu-locuri/", "source": "financiarul.ro · MEDAT · StartupCafe", "pub": "2026-12-01"
   },
   {
     "date": "2026-12-28", "sev": "galben", "cat": "sun",
