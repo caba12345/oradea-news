@@ -5,18 +5,18 @@
 // Itemi noi se ADAUGĂ LA ÎNCEPUTUL listei. Dedup după url și subiect.
 window.RADAR_ITEMS = [
   {
+    "date": "2027-01-01", "sev": "portocaliu", "cat": "sun",
+    "title": "UPDATE: Legea bugetului de stat pe 2027 promulgată pe 29 decembrie — confirmă ~1,26 mld. lei alocați pentru Start-Up Nation",
+    "summary": "Promulgare 29 dec 2026, după respingerea sesizării AUR la CCR; suma din proiect rămâne neschimbată, fără ediție nouă anunțată.",
+    "why": "Finanțarea grantului tău de 250.000 lei e acum garantată prin lege, nu doar propusă.",
+    "url": "https://www.economica.net/presedintele-nicusor-dan-a-promulgat-legea-bugetului-de-stat-pe-2027_1009166.html", "source": "economica.net · Forbes România · Agerpres", "pub": "2026-12-29"
+  },
+  {
     "date": "2026-12-30", "sev": "rosu", "cat": "sun",
     "title": "UPDATE: ULTIMA ZI — înscrierea la cursul SUN Sesiunea 2 se închide AZI, 30 decembrie, ora 20:00",
     "summary": "Azi e termenul final 30 dec 2026, 20:00, doar categoriile cu locuri rămase; cererea semnată trebuie încărcată.",
     "why": "Dacă nu te-ai înscris la curs, trebuie făcut AZI — nu mai există altă fereastră.",
     "url": "https://financiarul.ro/fonduri-europene/inscrierile-la-cursurile-start-up-nation-au-fost-prelungite-pana-pe-30-decembrie-doar-in-categoriile-cu-locuri/", "source": "financiarul.ro · MEDAT · StartupCafe", "pub": "2026-12-01"
-  },
-  {
-    "date": "2026-12-28", "sev": "galben", "cat": "sun",
-    "title": "Proiectul de buget 2027 alocă ~1,26 mld. lei pentru Start-Up Nation — doar plăți ediția 2024, nu ediție nouă",
-    "summary": "Buget 2027 înregistrat în Parlament 21 dec: ~1,26 mld. lei credite SUN; confirmă plăți ed. 4, fără semnal de ediție nouă.",
-    "why": "Confirmă bani disponibili pentru plata grantului tău după Sesiunea 2.",
-    "url": "https://startupcafe.ro/startup-nation-in-2027-programul-continua-cu-un-buget-de-1259-miliarde-lei-112317", "source": "StartupCafe · financiarul.ro", "pub": "2026-12-21"
   },
   {
     "date": "2026-12-11", "sev": "verde", "cat": "finantari",
